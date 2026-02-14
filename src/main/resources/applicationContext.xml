@@ -1,0 +1,27 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="student" class="com.klu.constructor_id.Student">
+    
+      <constructor-arg value="1"/>
+      <constructor-arg value="sasyasree"/>
+      <constructor-arg value="9500000"/>
+      <constructor-arg value="true"/>
+      <constructor-arg value="18"/>
+      <constructor-arg value="100"/>
+      <constructor-arg ref="course"/>
+    </bean>   
+       
+       
+       <bean id="course" class="com.klu.constructor_id.Course">
+       <constructor-arg value="Full Stack"/>
+       <constructor-arg value="4"/>
+       </bean>
+       
+
+       
+       
+</beans>
